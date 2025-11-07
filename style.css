@@ -1,0 +1,86 @@
+:root{
+--dark:#0f1724;
+--accent:#e74c3c
+}
+
+*{
+box-sizing:border-box
+}
+
+body{
+font-family:Inter, Arial, sans-serif;
+margin:0;
+background:#f8f9fb;
+color:var(--dark)
+}
+
+.top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:1rem 2rem;
+background:#fff;
+box-shadow:0 3px 8px rgba(0,0,0,.06)
+}
+
+.logo{
+height:52px
+}
+
+.hero{
+text-align:center;
+padding:2.5rem;
+background:linear-gradient(90deg,#fff,#f3f6fb)
+}
+
+.services{
+display:flex;
+gap:1rem;
+padding:2rem;
+justify-content:center
+}
+
+.service{
+background:#fff;
+padding:1.2rem;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+width:200px;
+text-align:center
+}
+
+.contact{
+padding:2rem;
+text-align:center
+}
+
+input{
+padding:.8rem;
+margin:.4rem;
+border-radius:8px;
+border:1px solid #e4e7eb;
+width:60%
+}
+
+.btn{
+background:var(--accent);
+color:#fff;
+padding:.6rem 1rem;
+border-radius:10px;
+border:none
+}
+
+.book{
+background:var(--accent);
+color:#fff;
+padding:.5rem .8rem;
+border-radius:8px;
+text-decoration:none
+}
+
+footer{
+padding:1rem;
+text-align:center;
+color:#6b6b6b
+}
+

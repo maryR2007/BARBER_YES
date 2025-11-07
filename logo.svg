@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80">
+<rect width="240" height="80" rx="10" fill="#fff"/>
+<g transform="translate(12,12)">
+<rect x="4" y="6" width="40" height="36" rx="6" fill="#0f1724"/>
+<path d="M10 22c6-8 26-8 30 0" stroke="#e74c3c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="60" y="40" font-family="Inter" font-weight="700" font-size="20" fill="#0f1724">BARBERYES</text>
+</g>
+</svg>
